@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.vercel/
+supabase/.temp/
+.DS_Store
+*.log
+*.zip
+tsconfig.tsbuildinfo
+
+# Secrets & local env files (keep .env.example template tracked)
+.env
+.env*
+!.env.example

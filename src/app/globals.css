@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #172554;
+  --paper: #F6F7FB;
+  --violet: #5B3CC5;
+  --blue: #356DAA;
+  --teal: #0F9D91;
+  --teal-text: #0B7A70;
+  --mint: #2AB8AC;
+  --coral: #E5364B;
+  --coral-text: #C2273B;
+  --amber: #F2A93B;
+  --line: #D9DCEB;
+  --muted-on-navy: #CAD3EA;
+}
+
+html {
+  scroll-padding-top: 5.5rem;
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-sans), var(--font-arabic), system-ui, sans-serif;
+  overflow-x: clip;
+}
+
+[dir="rtl"] body,
+[dir="rtl"] {
+  font-family: var(--font-arabic), var(--font-sans), system-ui, sans-serif;
+}
+
+.font-num {
+  font-family: var(--font-mono), monospace;
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* Official Logo Pill Stagger (hover-capable fine pointers only) */
+.logo-mark .logo-pill {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (hover: hover) and (pointer: fine) {
+  .group:hover .logo-mark .p1,
+  .logo-mark:hover .p1 {
+    transform: translateX(2px);
+  }
+  .group:hover .logo-mark .p3,
+  .logo-mark:hover .p3 {
+    transform: translateX(3px);
+  }
+  .group:hover .logo-mark .p5,
+  .logo-mark:hover .p5 {
+    transform: translateX(2px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
